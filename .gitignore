@@ -1,0 +1,12 @@
+# Config and secrets
+config.php
+.env
+
+# Uploads and images
+*.zip
+uploads/
+
+# Editor files
+.vscode/
+.idea/
+*.log
